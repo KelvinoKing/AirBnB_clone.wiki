@@ -54,9 +54,8 @@ Here are some examples of commands you can use in the command interpreter:
 
 The following individuals have contributed to this project:
 
-- [Author Name 1](#)
-- [Author Name 2](#)
-- [Author Name 3](#)
+- [Kelvin Njoroge Gachihi](#)
+- [Ishara Kulimushi](#)
 
 For a complete list of authors, please refer to the [AUTHORS](AUTHORS) file in the root of the repository.
 
